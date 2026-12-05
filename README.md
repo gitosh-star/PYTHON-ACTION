@@ -12,7 +12,7 @@ The goal is to understand how Python works by applying its fundamentals to simpl
 
 Read the complete article on Dev.to:
 
-[Read my Python 101 article]()
+[https://dev.to/david_gitonga_2983/python-101-your-complete-beginners-guide-from-setup-to-running-programs-14g3]()
 
 ## Project Files
 
